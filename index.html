@@ -6,24 +6,30 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ccircle cx='32' cy='32' r='12' fill='none' stroke='white' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='3' fill='white'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" id="ati" href="">
 <style>
-:root{--bg:#f4f7f6;--c:#fff;--t:#14211f;--m:#5d6d6a;--a:#0f766e;--b:#d9e2df}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1514;--c:#17211f;--t:#e6f0ee;--m:#8fa39f;--a:#2dd4bf;--b:#27342f}}
-*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:var(--bg);color:var(--t);padding-bottom:70px}
-header{background:var(--a);color:#fff;padding:12px 16px;font-weight:600;display:flex;justify-content:space-between;position:sticky;top:0;z-index:5}
-@media(prefers-color-scheme:dark){header{color:#06201c}}
-main{padding:12px;max-width:900px;margin:auto}section{display:none}section.on{display:block}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--c);border-top:1px solid var(--b)}
-nav button{flex:1;border:0;background:none;color:var(--m);padding:10px 2px;font-size:12px}nav button.on{color:var(--a);font-weight:700}
-.card{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:12px;margin-bottom:12px}
-button.p,label.p{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 12px;margin:3px 4px 3px 0;display:inline-block;font-size:14px}
-@media(prefers-color-scheme:dark){button.p,label.p{color:#06201c}}
-input,select,textarea{width:100%;padding:9px;border:1px solid var(--b);border-radius:8px;background:var(--bg);color:var(--t);font:inherit;margin:3px 0}
-.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--b);padding:6px;text-align:left;vertical-align:top}th{color:var(--m)}
-.m{color:var(--m);font-size:13px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:6px}.g img{width:100%;height:80px;object-fit:cover;border-radius:6px}
-.u{background:var(--a);color:#fff;padding:8px 10px;border-radius:10px;margin:6px 0 6px 20%;white-space:pre-wrap}.bt{background:var(--bg);padding:8px 10px;border-radius:10px;margin:6px 10% 6px 0;white-space:pre-wrap;overflow-x:auto}
-progress{width:100%}
+:root{--bg:#f3f6f8;--c:#fff;--t:#0f1d1b;--m:#60726f;--a:#0f766e;--a2:#115e59;--b:#e1e8e6;--s:0 1px 3px rgba(15,29,27,.08)}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1211;--c:#131d1b;--t:#e8f1ef;--m:#8da39f;--a:#2dd4bf;--a2:#14b8a6;--b:#233230;--s:none}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+header{background:linear-gradient(135deg,#0f766e,#115e59);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header svg{width:30px;height:30px;flex:none}header b{font-size:17px;display:block;line-height:1.1}header small{opacity:.8;font-size:12px}
+#net{margin-left:auto;font-size:12px;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.18)}
+main{padding:14px;max-width:860px;margin:auto}section{display:none}section.on{display:block}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--c);border-top:1px solid var(--b);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;border:0;background:none;color:var(--m);padding:8px 0 7px;font-size:11px;display:flex;flex-direction:column;align-items:center;gap:3px}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}nav button.on{color:var(--a);font-weight:600}
+.card{background:var(--c);border:1px solid var(--b);border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:var(--s)}
+h2{font-size:16px;margin:0 0 4px}
+button.p,label.p{background:var(--a);color:#fff;border:0;border-radius:10px;padding:11px 14px;margin:4px 6px 4px 0;display:inline-flex;align-items:center;font:600 14px system-ui;min-height:44px}
+@media(prefers-color-scheme:dark){button.p,label.p{color:#04201c}}
+button.p:active,label.p:active{filter:brightness(.9)}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--b);border-radius:10px;background:var(--bg);color:var(--t);font:inherit;margin:4px 0;min-height:44px}
+.sc{overflow-x:auto;padding:6px 10px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--b);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--m);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+.m{color:var(--m);font-size:13px}.chip{display:inline-block;background:var(--bg);border:1px solid var(--b);border-radius:99px;padding:3px 11px;margin:2px 4px 2px 0;font-size:12px;font-weight:600}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px;margin:6px 0}.g img{width:100%;height:84px;object-fit:cover;border-radius:8px}
+.u{background:var(--a);color:#fff;padding:9px 12px;border-radius:14px 14px 4px 14px;margin:8px 0 8px 18%;white-space:pre-wrap}@media(prefers-color-scheme:dark){.u{color:#04201c}}
+.bt{background:var(--c);border:1px solid var(--b);padding:9px 12px;border-radius:14px 14px 14px 4px;margin:8px 10% 8px 0;white-space:pre-wrap;overflow-x:auto}
+progress{width:100%;height:8px;border-radius:8px;accent-color:var(--a);margin-top:6px}
 </style></head><body>
-<header><span>Pocket SLM</span><span id="net" class="m" style="color:inherit"></span></header>
+<header><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#fff" fill-opacity=".2"/><circle cx="32" cy="32" r="12" fill="none" stroke="#fff" stroke-width="5"/><circle cx="32" cy="32" r="3" fill="#fff"/></svg><div><b>Pocket SLM</b><small>Private offline assistant</small></div><span id="net"></span></header>
 <main>
 <section id="files" class="on">
  <div class="card"><label class="p">Add files<input type="file" id="fi" multiple hidden></label>
@@ -48,15 +54,17 @@ progress{width:100%}
 <section id="dev"><div class="card"><button class="p" id="dref">Refresh</button><button class="p" onclick="csv('dev')">Export CSV</button></div>
  <div class="card sc" id="dout"></div></section>
 <section id="ai">
- <div class="card"><select id="mdl">
- <option value="SmolLM2-360M-Instruct">SmolLM2 360M (fastest, best for A15)</option><option value="Qwen2.5-0.5B-Instruct">Qwen2.5 0.5B (smarter, slower)</option></select>
- <select id="bld"><option value="q4f32_1">Safe build (q4f32, recommended)</option><option value="q4f16_1">Fast build (q4f16, may hang)</option></select>
+ <div class="card"><h2>Offline AI model</h2><select id="mdl">
+ <option value="SmolLM2-360M-Instruct-q4f32_1-MLC">SmolLM2 360M - recommended</option>
+ <option value="SmolLM2-135M-Instruct-q0f32-MLC">SmolLM2 135M - smallest, lower quality</option>
+ <option value="Qwen2.5-0.5B-Instruct-q4f32_1-MLC">Qwen2.5 0.5B - smarter, slower</option>
+ <option value="SmolLM2-360M-Instruct-q4f16_1-MLC">SmolLM2 360M fast (may hang on some phones)</option></select>
  <button class="p" id="load">Download / load model</button><progress id="pg" value="0" max="1" hidden></progress>
- <div id="ms" class="m">Without a model, built-in offline commands answer (try: "list documents", "table of pictures", "device info", "whatsapp messages"). After the first download the model works fully offline.</div></div>
+ <div id="ms" class="m">Works without a model too: try "list documents", "table of pictures", "list apps", "device info", "whatsapp messages". Model download is one-time; keep the screen on and stay in this tab.</div></div>
  <div id="log"></div>
  <div class="card"><textarea id="q" rows="2" placeholder="Ask about your files, apps, chats, hardware..."></textarea><button class="p" id="send">Send</button></div></section>
 </main>
-<nav id="nav"><button data-s="files" class="on">Files</button><button data-s="apps">Apps</button><button data-s="wa">WhatsApp</button><button data-s="dev">Device</button><button data-s="ai">Assistant</button></nav>
+<nav id="nav"><button data-s="files" class=on><svg viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Files</button><button data-s="apps"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>Apps</button><button data-s="wa"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-12 7l-5 1 1.5-4.5A8 8 0 1 1 21 12z"/></svg>Chats</button><button data-s="dev"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Device</button><button data-s="ai"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg>Assistant</button></nav>
 <script>
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const CAT={Documents:'pdf doc docx txt rtf odt ppt pptx xls xlsx csv md epub',Pictures:'jpg jpeg png gif webp heic bmp svg',Audio:'mp3 wav m4a aac ogg opus flac',Video:'mp4 mkv 3gp avi mov webm',Archives:'zip rar 7z tar gz',Apps:'apk xapk aab'};
@@ -71,7 +79,7 @@ function csv(k){const d={files:S.files,apps:S.apps,chat:S.chat,dev}[k];if(!d.len
  const t=[c.join(','),...d.map(r=>c.map(x=>'"'+String(r[x]??'').replace(/"/g,'""')+'"').join(','))].join('\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=k+'.csv';a.click()}
 // nav
-$('nav').onclick=e=>{const s=e.target.dataset.s;if(!s)return;document.querySelectorAll('section,nav button').forEach(x=>x.classList.remove('on'));$(s).classList.add('on');e.target.classList.add('on');if(s=='dev')devInfo()};
+$('nav').onclick=e=>{const bt=e.target.closest('button');const s=bt&&bt.dataset.s;if(!s)return;document.querySelectorAll('section,nav button').forEach(x=>x.classList.remove('on'));$(s).classList.add('on');bt.classList.add('on');window.scrollTo(0,0);if(s=='dev')devInfo()};
 // files
 function addFiles(list){for(const f of list){const p=f.webkitRelativePath||f.name;S.files.push({Name:f.name,Type:cat(f.name),Size:sz(f.size),Bytes:f.size,Modified:new Date(f.lastModified).toISOString().slice(0,10),Path:p});live[p]=f;
  if(cat(f.name)=='Apps')addApp(f.name.replace(/\.(apk|xapk|aab)$/i,''),'APK file')}
@@ -80,7 +88,7 @@ $('fi').onchange=e=>addFiles(e.target.files);$('fd').onchange=e=>addFiles(e.targ
 $('fclr').onclick=()=>{S.files=[];live={};save();rF()};$('fcat').onchange=$('fq').oninput=()=>rF();
 function rF(){const cs={};S.files.forEach(f=>cs[f.Type]=(cs[f.Type]||0)+1);const cur=$('fcat').value||'All';
  $('fcat').innerHTML=['All',...Object.keys(CAT),'Other'].map(c=>`<option ${c==cur?'selected':''}>${c}${cs[c]?' ':''}</option>`).join('').replace(/ <\/option>/g,'</option>');
- $('fsum').textContent=S.files.length+' files: '+Object.entries(cs).map(e=>e[0]+' '+e[1]).join(', ');
+ $('fsum').innerHTML=S.files.length?'<span class="chip">All '+S.files.length+'</span>'+Object.entries(cs).map(e=>'<span class="chip">'+e[0]+' '+e[1]+'</span>').join(''):'No files yet. Tap Add files or Add folder.';
  const q=$('fq').value.toLowerCase(),c=$('fcat').value;let r=S.files.filter(f=>(c=='All'||f.Type==c)&&f.Name.toLowerCase().includes(q));
  let h='';if(c=='Pictures'){h='<div class="g">'+r.filter(f=>live[f.Path]).slice(0,60).map(f=>`<img loading="lazy" src="${URL.createObjectURL(live[f.Path])}">`).join('')+'</div>'}
  $('fout').innerHTML=h+tbl(r.slice(0,300).map(f=>({Name:f.Name,Type:f.Type,Size:f.Size,Modified:f.Modified})),['Name','Type','Size','Modified'])+(r.length>300?`<p class="m">Showing 300 of ${r.length}. Narrow with search.</p>`:'')}
@@ -110,17 +118,18 @@ async function devInfo(){const d=[],a=(k,v)=>d.push({Item:k,Value:v});
 $('dref').onclick=devInfo;
 // assistant
 let eng=null;const addMsg=(c,t)=>{const d=document.createElement('div');d.className=c;d.innerHTML=md(t);$('log').append(d);d.scrollIntoView();return d};
-$('load').onclick=async()=>{const say=t=>$('ms').textContent=t;let wd,last=Date.now();
- if(!navigator.gpu){say('WebGPU not available in this browser. Enable chrome://flags/#enable-unsafe-webgpu and restart Chrome. Built-in commands still work.');return}
- $('pg').hidden=false;$('pg').value=0;
- try{say('Step 1/3: checking GPU...');const ad=await navigator.gpu.requestAdapter();if(!ad)throw new Error('No GPU adapter found.');
- const qz=$('bld').value;if(qz=='q4f16_1'&&!ad.features.has('shader-f16'))throw new Error('This GPU lacks f16 support. Choose the Safe build.');
- say('Step 2/3: loading engine library ('+qz+')...');
- const w=await Promise.race([import('https://esm.run/@mlc-ai/web-llm'),new Promise((_,r)=>setTimeout(()=>r(new Error('Engine library did not load in 40s. cdn blocked? Try another Wi-Fi or VPN.')),40000))]);
+$('load').onclick=async()=>{const say=t=>$('ms').textContent=t;let wd,wl,last=Date.now(),t0=Date.now();
+ if(!navigator.gpu){say('WebGPU not available. Use latest Chrome and enable chrome://flags/#enable-unsafe-webgpu, then restart. Built-in commands still work.');return}
+ $('pg').hidden=false;$('pg').value=0;$('load').disabled=true;
+ try{try{wl=await navigator.wakeLock.request('screen')}catch(e){}
+ say('Step 1/3: checking GPU...');const ad=await navigator.gpu.requestAdapter();if(!ad)throw new Error('No GPU adapter found.');
+ const id=$('mdl').value;if(/f16/.test(id)&&!ad.features.has('shader-f16'))throw new Error('This GPU lacks f16 support. Choose another model.');
+ say('Step 2/3: loading engine library...');
+ const w=await Promise.race([import('https://esm.run/@mlc-ai/web-llm'),new Promise((_,r)=>setTimeout(()=>r(new Error('Engine library did not load in 40s. Network may block cdn: try other Wi-Fi or VPN.')),40000))]);
  say('Step 3/3: downloading model...');
- wd=setInterval(()=>{if(Date.now()-last>60000)say('No progress for 60s. If this stays, huggingface.co may be blocked (try VPN/other network) or switch to the Safe build and reload the page.')},5000);
- eng=await w.CreateMLCEngine($('mdl').value+'-'+qz+'-MLC',{initProgressCallback:r=>{last=Date.now();$('pg').value=r.progress;say(r.text)}},{context_window_size:1024});
- say('Model ready (cached for offline use).')}catch(e){say('Load failed: '+e.message)}finally{clearInterval(wd)}};
+ wd=setInterval(()=>{if(Date.now()-last>60000)say('No progress for 60s. Network may block huggingface.co or is too slow: try Wi-Fi/VPN, or choose the 135M model.')},5000);
+ eng=await w.CreateMLCEngine(id,{initProgressCallback:r=>{last=Date.now();$('pg').value=r.progress;say(Math.round(r.progress*100)+'% - '+Math.round((Date.now()-t0)/1000)+'s - '+r.text)}},{context_window_size:1024});
+ say('Model ready. Cached for offline use.')}catch(e){say('Load failed: '+e.message)}finally{clearInterval(wd);$('load').disabled=false;try{wl&&wl.release()}catch(e){}}};
 function ctx(){const cs={};S.files.forEach(f=>cs[f.Type]=(cs[f.Type]||0)+1);
  return 'FILES: '+JSON.stringify(cs)+'\nSample files: '+S.files.slice(-25).map(f=>f.Name+'('+f.Type+')').join('; ')+'\nAPPS: '+S.apps.map(a=>a.Name+'('+a.Type+')').join(', ')+'\nDEVICE: '+dev.map(x=>x.Item+'='+x.Value).join('; ')+'\nWHATSAPP last: '+S.chat.slice(-25).map(m=>m.Sender+': '+m.Message.slice(0,80)).join(' | ')}
 function rule(q){q=q.toLowerCase();const T=(r,c)=>'| '+c.join(' | ')+' |\n|'+c.map(()=>'---').join('|')+'|\n'+r.map(x=>'| '+c.map(k=>String(x[k]).replace(/\|/g,'/')).join(' | ')+' |').join('\n');
